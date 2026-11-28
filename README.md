@@ -8,6 +8,14 @@
 
 A simple Amazon ERP built for Muse: manage listings, draft copy, and submit through SP-API. Written in Bun + TypeScript, with data stored in local SQLite.
 
+## 把这套代码交给 Muse，你的个人 ERP 就跑起来了
+
+不需要再买付费 ERP，也不需要自己懂代码、搭服务器。把这个仓库交给 Muse，告诉它你要一个自己的 Amazon ERP，Muse 会帮你自动安装、配置、运行起来：连上你自己的 SP-API 凭证，listing、草稿、提交、核对都在你自己的电脑上跑，数据和凭证不出本机。
+
+## Hand this code to Muse — your personal ERP is up and running
+
+No paid ERP, no coding, no server to set up. Give this repository to Muse and ask for your own Amazon ERP: Muse installs, configures and runs it for you. Connect your own SP-API credentials, and your listings, drafts, submissions and verification all run on your own machine — your data and credentials never leave it.
+
 ---
 
 ## 中文
