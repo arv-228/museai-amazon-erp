@@ -1,0 +1,8 @@
+{
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "Amazon Haul ERP",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "amazon-haul-erp"
+}

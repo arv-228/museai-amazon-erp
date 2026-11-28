@@ -1,0 +1,16 @@
+# Dependencies / build outputs / local data — never commit these.
+node_modules/
+.bun-cache/
+app.db
+app.db-shm
+app.db-wal
+client/dist/
+client/dist-cvm/
+server/dist/
+.space-build/
+.space-build-cvm/
+.harness/
+audits/
+.env
+*.tsbuildinfo
+*.muse-github-snapshot-sync.json
